@@ -237,6 +237,8 @@ openings lined up, and click in the USB-C cover.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-optocam-zero-pi-camera/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=optocam-zero-pi-camera)
 - [Bill of Material (PDF)](docs/Optocam%20Zero%20Pocket%20Camera%20with%20Raspberry%20Pi%20Zero%202%20W%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Optocam%20Zero%20Pocket%20Camera%20with%20Raspberry%20Pi%20Zero%202%20W%20-%20Build%20Guide.pdf)
 
