@@ -1,0 +1,924 @@
+{
+ "kind": "github",
+ "repo": "dorukkumkumoglu/optocamzero",
+ "commit": "a60f1f28aff38f8822f80ba8972cd87f1a54014d",
+ "url": "https://github.com/dorukkumkumoglu/optocamzero/tree/a60f1f28aff38f8822f80ba8972cd87f1a54014d",
+ "mirror_dir": "source/upstream",
+ "license": "CC-BY-SA-4.0 (LICENSE file at commit, added 2026-03-27 in b70e4ea \"Switch to CC BY-SA 4.0 license\"; GitHub API spdx NOASSERTION because the file is a summary, not the legal code)",
+ "release_used": {
+  "tag": "v1.2.1",
+  "asset": "optocam-zero-buildroot-v1.2.1.img",
+  "bytes": 369099264,
+  "sha256": "d1b95ba7d8f615f80cb19c67f8ce3b920edda5bb0b0fb3de46f9f32ada7beaa7",
+  "url": "https://github.com/dorukkumkumoglu/optocamzero/releases/download/v1.2.1/optocam-zero-buildroot-v1.2.1.img",
+  "note": "linked, not mirrored (369 MB SD-card image built by the author from software/firmware-buildroot)"
+ },
+ "files": [
+  {
+   "path": ".github/FUNDING.yml",
+   "mode": "100644",
+   "bytes": 24,
+   "git_blob_sha": "f3f33097fc44f52797ea71f03a88c930f1257875",
+   "sha256": "a021adb1f3b8141b9656e87b1ee414d7f1b35597b96e867f33485e5241b310ba"
+  },
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "bytes": 10,
+   "git_blob_sha": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+   "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 713,
+   "git_blob_sha": "4d9adf9db1b2451543503612ac76882bed3090d4",
+   "sha256": "547d0a126ed1ab72b9a2fb22ab73a8625d2835b49f80615f3f92034775185a16"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 3209,
+   "git_blob_sha": "82538a94f73109a37a7a8f6894e31a11dba763a4",
+   "sha256": "c257bc106150dd1fa86f8bbce35950bc122d639709688ae46f9364671d25b257"
+  },
+  {
+   "path": "assets/.gitkeep",
+   "mode": "100644",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "assets/DSCG1207-Edit.jpg",
+   "mode": "100644",
+   "bytes": 639929,
+   "git_blob_sha": "a9c337ac785397885ec3fdc6e317d994a20c759b",
+   "sha256": "a653202ec969f2519e472f192375290168a181bac367ff1a8907a9d10b678197"
+  },
+  {
+   "path": "assets/DSCG1515.jpg",
+   "mode": "100644",
+   "bytes": 943258,
+   "git_blob_sha": "068a7f571b77f7861626e7b7358d71fc69164771",
+   "sha256": "fc012e91baa63f11bbcfe1e3768258fc951c3030b549eab7a431beec81b632bf"
+  },
+  {
+   "path": "assets/DSCG1526-2.jpg",
+   "mode": "100644",
+   "bytes": 735811,
+   "git_blob_sha": "8600fd83b4a726491cd34a6bcdbb018b2cc89882",
+   "sha256": "f8a8b8b92ace51a99669abc885255d08bcf352586af2e8ecb56cd3fa7090337a"
+  },
+  {
+   "path": "assets/DSCG1636.jpg",
+   "mode": "100644",
+   "bytes": 1867992,
+   "git_blob_sha": "c3d6f1efc56b9616565968af8432c06eb85b6653",
+   "sha256": "e7799b53db6e6622634d64f9933169671ddf9aafdf3b071009101720d03c1773"
+  },
+  {
+   "path": "assets/DSCG1642.jpg",
+   "mode": "100644",
+   "bytes": 2305850,
+   "git_blob_sha": "dd7e2f7c25e2d20bb744402a0de37bd0e58fe791",
+   "sha256": "1131312585d011e1807a3723cd9055e46e403ff4e2fc4e04b4b281431a303f7d"
+  },
+  {
+   "path": "assets/DSCG1643.jpg",
+   "mode": "100644",
+   "bytes": 2106028,
+   "git_blob_sha": "3f12ea866e0e5bee3c206edd0726ea1936b63dee",
+   "sha256": "fd10333c58f504ecae591f55f04192e6a38db3b7a9a2e9aac3d2fe5211df334c"
+  },
+  {
+   "path": "assets/DSCG1663.jpg",
+   "mode": "100644",
+   "bytes": 2198879,
+   "git_blob_sha": "00bab0cc099beb7113f90afdcf4277032764898e",
+   "sha256": "c61b783e405a24faede636a099e397f68c65798623cd593ea98961c30196309b"
+  },
+  {
+   "path": "assets/Optocamzero_120.jpg",
+   "mode": "100644",
+   "bytes": 702571,
+   "git_blob_sha": "aa982dee95e8fad315c75d18f6700d5e53662025",
+   "sha256": "1a905cf03c3f2cdc52ca522fbcb58fe98fe9a8eebf93e1f7e032380359fb0706"
+  },
+  {
+   "path": "assets/Optocamzero_133.jpg",
+   "mode": "100644",
+   "bytes": 441930,
+   "git_blob_sha": "da253b343d1589f9d5c71a53f2724780c10c8dfe",
+   "sha256": "b388268d2bb718604794251b7bb2cf34a17de2400b78f073f934b2b3ddfa2f9d"
+  },
+  {
+   "path": "assets/Optocamzero_166.jpg",
+   "mode": "100644",
+   "bytes": 749027,
+   "git_blob_sha": "8d92906a396af8ab6ab5c3310151b1d60a6454ef",
+   "sha256": "ea898f0982042b44a105c4859330e69162fbd2ce73e872c154c822315e6450b6"
+  },
+  {
+   "path": "assets/Optocamzero_200.jpg",
+   "mode": "100644",
+   "bytes": 527998,
+   "git_blob_sha": "e2db4bc6f86fc3cbd83e3e76ef442fd41c465b76",
+   "sha256": "9aa061018e9aab4886848755e6192440525a9b3a955f60a93ba992292c92b808"
+  },
+  {
+   "path": "assets/Optocamzero_332.jpg",
+   "mode": "100644",
+   "bytes": 672476,
+   "git_blob_sha": "d0ccd0a6df1f1c883ce744abe3f9c946ab82c276",
+   "sha256": "58789ec0845352e67a7733048beae4faef39e7efcfaa8e9876636f931ca77880"
+  },
+  {
+   "path": "assets/Optocamzero_333.jpg",
+   "mode": "100644",
+   "bytes": 741278,
+   "git_blob_sha": "55944fbcfce443cac32764647de71128a4e10b59",
+   "sha256": "2790ea1a8f3e9326c222817a79a01491551cf3aaabe7d48acdc9becb7f24f76f"
+  },
+  {
+   "path": "assets/Optocamzero_45.jpg",
+   "mode": "100644",
+   "bytes": 576726,
+   "git_blob_sha": "ed094a72caa7d75282457e5444a67b7807cc875b",
+   "sha256": "79246f8bdd976340ed05c8299808ea67e7dd5d848f0f7b10924affd011df846b"
+  },
+  {
+   "path": "assets/Optocamzero_69.jpg",
+   "mode": "100644",
+   "bytes": 898990,
+   "git_blob_sha": "17f59c8f980cf1659f5423f51b0e6c5f680bb05a",
+   "sha256": "0471bb1542189b8971150b2210ccbeb380b735683bd258fa75f55537eb7ce63c"
+  },
+  {
+   "path": "assets/Optocamzero_97-2.jpg",
+   "mode": "100644",
+   "bytes": 616646,
+   "git_blob_sha": "6a724da313e2756d6e090f6434ae6a966da15b27",
+   "sha256": "4d3c41a5e484267ca3e76b1114af436404bfcda8f08ab9f7f7c99f475bc9fc19"
+  },
+  {
+   "path": "assets/exploded-1.jpg",
+   "mode": "100644",
+   "bytes": 1037630,
+   "git_blob_sha": "6e7ca1a65219624a8d94fed1b870fe8996933c45",
+   "sha256": "c67848a5634dc18f2924655f2164af4ad34e7931f3d7e749b8979d351a545543"
+  },
+  {
+   "path": "assets/exploded-2.png",
+   "mode": "100644",
+   "bytes": 2424343,
+   "git_blob_sha": "8e11f6ff0ce9c37edf77a87d91b4fea961750538",
+   "sha256": "b7430a554824996da8f46252fddacda1dbf10570721ccb523d908ac1655b9bad"
+  },
+  {
+   "path": "assets/hotspot-interface-1.png",
+   "mode": "100644",
+   "bytes": 1605647,
+   "git_blob_sha": "b186389a0c10c03002dcb8f03d542cb25601011d",
+   "sha256": "e49f1d27e41786521435ca811dcab073dda3804c277ef1777bdd592f94c84c13"
+  },
+  {
+   "path": "assets/hotspot-interface-2.png",
+   "mode": "100644",
+   "bytes": 714188,
+   "git_blob_sha": "7d971d5597bab8e0323c1e8df5ccb40d43ed7356",
+   "sha256": "f0136c7fd242b51435e1a2298143da5ff6ff925579594c3e6cf6673abfbce926"
+  },
+  {
+   "path": "assets/hotspot_interface-1.png",
+   "mode": "100644",
+   "bytes": 1484981,
+   "git_blob_sha": "9e7b4471430e6163c701e575d07d701eb35b5e06",
+   "sha256": "f799bbde2ebbcd2cbe7d1e1580481fb009b947c26431266375b5f8502afc9c8b"
+  },
+  {
+   "path": "assets/optocam-screens.png",
+   "mode": "100644",
+   "bytes": 617624,
+   "git_blob_sha": "c4b33524aae3a7bb70aad9472f4ad0cc1421fafe",
+   "sha256": "ec506b4fd26d741ec48e3258b34e8e5650c0f3f3397c9b9dd03a07aa3a8ec9a8"
+  },
+  {
+   "path": "hardware/BOM.md",
+   "mode": "100644",
+   "bytes": 2753,
+   "git_blob_sha": "98cc7d0aae5ee024976166c772b845e1bdf9d284",
+   "sha256": "d668200e3a32a2a31e3293b53e9543e748f68e73cd4eba99e23228f18aa87b87"
+  },
+  {
+   "path": "hardware/README.md",
+   "mode": "100644",
+   "bytes": 2562,
+   "git_blob_sha": "daca8fba7287080da1f54929c3b79251e46ccf44",
+   "sha256": "7c79a02e65d329d3d033a8afe5404d2c2d7a7220d4f5459fe88e3841e6a33302"
+  },
+  {
+   "path": "hardware/cad/lanyard-lock_V1.0.step",
+   "mode": "100644",
+   "bytes": 849898,
+   "git_blob_sha": "d6462a95ecf9fa7b1e6b6a7d98942a91b0bd1ba6",
+   "sha256": "7ce8a550665ae179a225caaff6c9d0ee067804cb05292a5919f46dfb94475650"
+  },
+  {
+   "path": "hardware/cad/optocamzero_V1.0.step",
+   "mode": "100644",
+   "bytes": 48980059,
+   "git_blob_sha": "9eb669085964b1fbb6fb9bb8e7e8e8a5d2abb56b",
+   "sha256": "3384ccb5c5f222821a61dea05fde6ad6d7e5896e4eabc3b1bb8dc840d967e987"
+  },
+  {
+   "path": "hardware/cad/optocamzero_V1.1.step",
+   "mode": "100644",
+   "bytes": 49153694,
+   "git_blob_sha": "b530837d18b9c3d6e488bbd991de400db73913f6",
+   "sha256": "9c4da17832337f7bee0ed323a2cb30cc64cb2050d41757d053036e24b7eaec98"
+  },
+  {
+   "path": "hardware/optocamzero-build-guide.pdf",
+   "mode": "100644",
+   "bytes": 8301331,
+   "git_blob_sha": "831b7f2d42676d5656f71ef60ea7e3bb88716bfe",
+   "sha256": "bc704720def7a20ee2001eb331a7cfd90325c5b9f1792a6201c688255a2e92fe"
+  },
+  {
+   "path": "hardware/print-ready/optocamzero-transparent_v1.0_bambustudio.3mf",
+   "mode": "100644",
+   "bytes": 704705,
+   "git_blob_sha": "170ec0c10e21a656b84431f4a29f6116e2470337",
+   "sha256": "514ee98ae41055ca393cb436b864b11c8b2f843561f2aaf10f3d569f98f02c6b"
+  },
+  {
+   "path": "hardware/print-ready/optocamzero-transparent_v1.1_bambustudio.3mf",
+   "mode": "100644",
+   "bytes": 856414,
+   "git_blob_sha": "a5468b690f42b6fb99cbaace4b80bac44dee3368",
+   "sha256": "fce0744db63f5be7b293076a19adc1d96c14c30b4555779780ad65161ab37d42"
+  },
+  {
+   "path": "hardware/print-ready/optocamzero_v1.0_bambustudio.3mf",
+   "mode": "100644",
+   "bytes": 689808,
+   "git_blob_sha": "ff5cb2fe70b78bd62c0ca5e4ce13ab902135bd03",
+   "sha256": "84baff8e1715ec49b22774f14c0fad6fe90daf24869d678f09d00432a61211f6"
+  },
+  {
+   "path": "hardware/print-ready/optocamzero_v1.1_bambustudio.3mf",
+   "mode": "100644",
+   "bytes": 837653,
+   "git_blob_sha": "f44428b20d2afe3c34cb679c0612b92099edbee7",
+   "sha256": "2904f551e7dc706e12426a118384b5eecb7b158f014fdcebe99cc20fad780249"
+  },
+  {
+   "path": "hardware/stls/back-panel_v1.0.stl",
+   "mode": "100644",
+   "bytes": 137984,
+   "git_blob_sha": "6d0c04ebbdc0766eb74eacf181352d7dc65b7a37",
+   "sha256": "4dacb1ec4d0f619e85d708e55a2cee583416608525695fa6bd45636ae7938bf1"
+  },
+  {
+   "path": "hardware/stls/battery-door_v1.0.stl",
+   "mode": "100644",
+   "bytes": 12684,
+   "git_blob_sha": "bcd25ec0d23021254fd855301c83524d38ce9284",
+   "sha256": "dc7208db9f8164b42eb7b7fd8dfcd1930fa16161393c4e439c948a07d38f4767"
+  },
+  {
+   "path": "hardware/stls/battery-level-visor_v1.0.stl",
+   "mode": "100644",
+   "bytes": 46684,
+   "git_blob_sha": "b5669c231fb5188de18fa9461677f6605c09808f",
+   "sha256": "9f20037a88c90dbe29d9c4266f960e5ccb140b0c0892723abe4a3ba76a6a56db"
+  },
+  {
+   "path": "hardware/stls/camera-circle_v1.0.stl",
+   "mode": "100644",
+   "bytes": 207284,
+   "git_blob_sha": "758fed56aa96a8b0f3f9c57c7666107406d005ad",
+   "sha256": "1f88d946c4f6cef16763333072a89e93ef6b6480967d0d233553cc4822b7d50f"
+  },
+  {
+   "path": "hardware/stls/camera-cover_v1.0.stl",
+   "mode": "100644",
+   "bytes": 106084,
+   "git_blob_sha": "07a7dd40792d3a3e225665290212017b793ab231",
+   "sha256": "879505dec7b38da7d92ace5840ae9d68c0c796e1ff855460134e6b94ee6e684e"
+  },
+  {
+   "path": "hardware/stls/case-b_v1.0.stl",
+   "mode": "100644",
+   "bytes": 190684,
+   "git_blob_sha": "73c30b8fa5203a68f9e5f3b371ee572a350af5fb",
+   "sha256": "5cfb0a42197fd5de6da2726cc37021224d46792e6add57cc9d7bd36021ed4abf"
+  },
+  {
+   "path": "hardware/stls/case_v1.0.stl",
+   "mode": "100644",
+   "bytes": 185084,
+   "git_blob_sha": "324f53ce8a3b141633a348690edcf9b4b91e1a8e",
+   "sha256": "db45ddd570feeee293c2a6e154a2aad723053ec63dfc4b7fd85a25e139682ee8"
+  },
+  {
+   "path": "hardware/stls/enclosure-opaque_v1.0.stl",
+   "mode": "100644",
+   "bytes": 258484,
+   "git_blob_sha": "72a93ca5b76df6ac8b1af67a72c66283795de6b4",
+   "sha256": "6be141ea89f383a1a0672517c7cfeee9cc70012c12f5765c7b860bccf6fcbddb"
+  },
+  {
+   "path": "hardware/stls/enclosure_v1.0.stl",
+   "mode": "100644",
+   "bytes": 246284,
+   "git_blob_sha": "90f8231319ef5e2eed4a839444014a6c60e85c0d",
+   "sha256": "07bb51f0360fffc2f29d3b11b0acf419dd92cebdd475fdbd8680099e8510e425"
+  },
+  {
+   "path": "hardware/stls/front-panel_v1.0.stl",
+   "mode": "100644",
+   "bytes": 76284,
+   "git_blob_sha": "1d138a17637edb29c2807f74736c340a54fc1270",
+   "sha256": "ba027fd1d188a7bfde2e857bf7e9846d2aeb6b80735d82d1ef28ebfe13caaf54"
+  },
+  {
+   "path": "hardware/stls/front-spacer-thicker-screen_v1.0.stl",
+   "mode": "100644",
+   "bytes": 121084,
+   "git_blob_sha": "1f32764aa0c95e33de5a98b00123de67461f2f59",
+   "sha256": "f41cf32fee5dc1b722b7d831df3235bf7f543702545f26ecb9f9622a97fdf883"
+  },
+  {
+   "path": "hardware/stls/front-spacer_v1.0.stl",
+   "mode": "100644",
+   "bytes": 117884,
+   "git_blob_sha": "dc801bdccb6989d2cde345e7a43a742e3c701916",
+   "sha256": "84e0e64dc1e916ea6f74bd32f9ef2a5f3161ce253eb50271f4b029009e6b6848"
+  },
+  {
+   "path": "hardware/stls/joystick-button_v1.0.stl",
+   "mode": "100644",
+   "bytes": 54884,
+   "git_blob_sha": "ad521f559f7432bd15491a91ab1de818d6183ae2",
+   "sha256": "ca7646c428c739f1ee0ac92ef9c32fb8fb948bc413a19865c4e31d3c562fed7c"
+  },
+  {
+   "path": "hardware/stls/lanyard-lock-bottom_v1.0.stl",
+   "mode": "100644",
+   "bytes": 248684,
+   "git_blob_sha": "b02cdb6123f78aeeaf66c86ab79a0983a15687ab",
+   "sha256": "7f096f46054c49311e1ab0eeff639b9c3a933957489066745233a171b4a9a4dd"
+  },
+  {
+   "path": "hardware/stls/lanyard-lock-top_v1.0.stl",
+   "mode": "100644",
+   "bytes": 393284,
+   "git_blob_sha": "da3f05bec68bd9bab0001db9a3a2bd8bf4a0617d",
+   "sha256": "f5f86e4ecdd236cba00fa959cc44cbaf586efc4538072c588cadab9da441c7c4"
+  },
+  {
+   "path": "hardware/stls/on-off-button_v1.0.stl",
+   "mode": "100644",
+   "bytes": 31884,
+   "git_blob_sha": "e5c50d47acb992b239af98a7ee0d6ee9bebe3651",
+   "sha256": "fb7cd67edd021f3e51651a0f3dc1e580b68fa9777ee35a9ef047c56d59f462d4"
+  },
+  {
+   "path": "software/README.md",
+   "mode": "100644",
+   "bytes": 4461,
+   "git_blob_sha": "1efb85838be1b86f3d3e395c80109eace91966f3",
+   "sha256": "8f670f137f74820c5eeb982d8f720d8927ac9290909ce0c1dba7b48a04b9aef1"
+  },
+  {
+   "path": "software/firmware-buildroot/.gitignore",
+   "mode": "100644",
+   "bytes": 407,
+   "git_blob_sha": "c934972048b9ce5e72cc6755b1ac5cea3203be90",
+   "sha256": "697be12a9b4303f2830b7a82902dc29c70be28d66c36cfb53c4d9b000cc8f069"
+  },
+  {
+   "path": "software/firmware-buildroot/README.md",
+   "mode": "100644",
+   "bytes": 2497,
+   "git_blob_sha": "aac6d0fd270b356996de72e7b0a3a7c5bf40d52f",
+   "sha256": "fd9f6ad1df52f5b1a040a5e1ee605f7619c206c6cbe98188b29f556b7cf3bab4"
+  },
+  {
+   "path": "software/firmware-buildroot/config/busybox.fragment",
+   "mode": "100644",
+   "bytes": 79,
+   "git_blob_sha": "a7d39e04a1625fb01aed413b7e1dedec9dc52482",
+   "sha256": "85e6ab6c0d35073b53c48944f36c3face6029230fe09ec75745a9a5826c96354"
+  },
+  {
+   "path": "software/firmware-buildroot/config/cmdline.txt",
+   "mode": "100644",
+   "bytes": 82,
+   "git_blob_sha": "d4d548d83d9653fd5d73f5cd85e12db9b8d4158c",
+   "sha256": "9139b0f09197097d3abae8563d241baea1816456b0ad157ae39147bf98cfbdd6"
+  },
+  {
+   "path": "software/firmware-buildroot/config/config_zero2w.txt",
+   "mode": "100644",
+   "bytes": 1334,
+   "git_blob_sha": "d1f19a02e75f210bdd0777188c8ed340c59d9a7e",
+   "sha256": "62c22474d2cf8e89cfc36ca9b05b9598f893b667d0fbeed76c541c4fd37a901c"
+  },
+  {
+   "path": "software/firmware-buildroot/config/genimage.cfg.in",
+   "mode": "100644",
+   "bytes": 417,
+   "git_blob_sha": "c82e2975a95020c8467f600f43beb28b9c7da260",
+   "sha256": "da4dd8fc93c06b81893f5ade2e670135a3e7c5670fa523d9414e1dc748d588fb"
+  },
+  {
+   "path": "software/firmware-buildroot/config/post-build.sh",
+   "mode": "100755",
+   "bytes": 856,
+   "git_blob_sha": "ff3555a7f2b11d48dd63b885cfa6d3141ba49775",
+   "sha256": "40667a4168151e8c3d16f172ee1b77655ef45ef2239131c2115f97d63f485d30"
+  },
+  {
+   "path": "software/firmware-buildroot/config/post-image.sh",
+   "mode": "100755",
+   "bytes": 1267,
+   "git_blob_sha": "9b9eac972bacd7fc89e194d095ddde52216ed5e5",
+   "sha256": "d96e27c036758e26b10dff6dea09e3e07fce414a254e7dff6701fc5ea7ff5810"
+  },
+  {
+   "path": "software/firmware-buildroot/debug/S03display-logging",
+   "mode": "100755",
+   "bytes": 232,
+   "git_blob_sha": "d5226d57f2dba9072683b3d7d7386d9c00b7695e",
+   "sha256": "7bd884cc6d9fbb86d669830e84fbf3a27bf53b0605ff02f1c5bd94df000839be"
+  },
+  {
+   "path": "software/firmware-buildroot/debug/S91wifidebug",
+   "mode": "100644",
+   "bytes": 1319,
+   "git_blob_sha": "14855ea1de78b461bb6ddbf73a6d5481dea3ceb3",
+   "sha256": "37fef1489fb0675b455ce131aede2fc88b65fb9a404bd11baa4f240e5260f425"
+  },
+  {
+   "path": "software/firmware-buildroot/debug/S99camtest",
+   "mode": "100644",
+   "bytes": 1356,
+   "git_blob_sha": "06654dff721a206edafb02feb9fba4eca99a422d",
+   "sha256": "16f31fdbc7ed0d0f620a8dbbd8d16598898b25d147b5729c89e888e79f4759be"
+  },
+  {
+   "path": "software/firmware-buildroot/debug/S99debugcap",
+   "mode": "100644",
+   "bytes": 637,
+   "git_blob_sha": "f439cfc1f518ad524cb7dc1ef77ef442dbf090d2",
+   "sha256": "66f8976150f6e0ce10c973a58c997a3d06b5a83ea2924472fe20b0a0847f43d9"
+  },
+  {
+   "path": "software/firmware-buildroot/debug/debug-capture.sh",
+   "mode": "100644",
+   "bytes": 701,
+   "git_blob_sha": "2d9cc09ee3e947cc682ea90454bb2eb9b664e2a2",
+   "sha256": "7dd75414d57e0fae5734716b8cdf1e18b379f44b33cb5b1dc945c6345daa845a"
+  },
+  {
+   "path": "software/firmware-buildroot/defconfig/optocam_zero_buildroot_defconfig",
+   "mode": "100644",
+   "bytes": 2053,
+   "git_blob_sha": "55b2d005c50647ffcbb94c4ef2f06fa9691befde",
+   "sha256": "f815770d2c3b6002aaf80072993d24aca64e03251e1d1de50decdd603289d7fa"
+  },
+  {
+   "path": "software/firmware-buildroot/docs/RELEASE_NOTES_2026-07-03.md",
+   "mode": "100644",
+   "bytes": 1309,
+   "git_blob_sha": "a4bc2f0d4e8ad5972147b437eb6edb8e9a9fb133",
+   "sha256": "64e1a8a69d7400391611e6e71c502fec598e0674729b2110cea37e80c456f872"
+  },
+  {
+   "path": "software/firmware-buildroot/docs/SCRUB_NOTES.md",
+   "mode": "100644",
+   "bytes": 968,
+   "git_blob_sha": "5272ab117a34cb9d76b8ebefdd055d324751a70d",
+   "sha256": "03be8717c00713e83366f14801d279a8c50ab3c7270edf7f2c75531de60e4e7f"
+  },
+  {
+   "path": "software/firmware-buildroot/kernel/optocam-lean.fragment",
+   "mode": "100644",
+   "bytes": 2149,
+   "git_blob_sha": "fc436801b85e1b46622c0400fcff0bbbd4c8327f",
+   "sha256": "5ca6504c6c319af79fbd7a1bcbf342677c8e1c05a3294787d585fae329329191"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S01seedrng",
+   "mode": "100755",
+   "bytes": 52,
+   "git_blob_sha": "c5482903fa90bf61b816a9ed9369b5e77d46ed13",
+   "sha256": "bf31dea1ac9b9c69e2974b3afcc8a1aba2d6562b2fc6e172acf7f3f18c3de41c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S01splash",
+   "mode": "100755",
+   "bytes": 404,
+   "git_blob_sha": "7efe38adcfe8859af689c638959f0052d5a1eb94",
+   "sha256": "5dadc3e583496c6260c0e13db6ad6ba80df7c35b55b0db36d45891151adaf229"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S01syslogd",
+   "mode": "100755",
+   "bytes": 52,
+   "git_blob_sha": "c5482903fa90bf61b816a9ed9369b5e77d46ed13",
+   "sha256": "bf31dea1ac9b9c69e2974b3afcc8a1aba2d6562b2fc6e172acf7f3f18c3de41c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S02klogd",
+   "mode": "100755",
+   "bytes": 52,
+   "git_blob_sha": "c5482903fa90bf61b816a9ed9369b5e77d46ed13",
+   "sha256": "bf31dea1ac9b9c69e2974b3afcc8a1aba2d6562b2fc6e172acf7f3f18c3de41c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S02modules",
+   "mode": "100755",
+   "bytes": 517,
+   "git_blob_sha": "6c3f72b816ff11a4d35954b463cf044e75dc84c4",
+   "sha256": "8c5afd8ed7c3abd1f88770da6280c8c224387c46b86fefb0afa6e0b27f01e9a4"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S02sysctl",
+   "mode": "100755",
+   "bytes": 52,
+   "git_blob_sha": "c5482903fa90bf61b816a9ed9369b5e77d46ed13",
+   "sha256": "bf31dea1ac9b9c69e2974b3afcc8a1aba2d6562b2fc6e172acf7f3f18c3de41c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S03display",
+   "mode": "100755",
+   "bytes": 1395,
+   "git_blob_sha": "4b84cb86a6aa7f41f5e7d607f3575c7425ece073",
+   "sha256": "6bb1246026333ceae9a33ee33b6b7a43b9b37f469a50143bfb96c96e3ceac8a5"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S04pwrjournal",
+   "mode": "100755",
+   "bytes": 2106,
+   "git_blob_sha": "23a6f4cbc8c4b0ac9dc3938006b8bcf4bf4e6080",
+   "sha256": "8882e771f7f2266433256b8204ac1165bf79a506600ac72454ff45b77bc2ec40"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S40network",
+   "mode": "100755",
+   "bytes": 52,
+   "git_blob_sha": "c5482903fa90bf61b816a9ed9369b5e77d46ed13",
+   "sha256": "bf31dea1ac9b9c69e2974b3afcc8a1aba2d6562b2fc6e172acf7f3f18c3de41c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S50dropbear",
+   "mode": "100755",
+   "bytes": 81,
+   "git_blob_sha": "97816b09bc9708a045f9beea3a6884183c3a24b1",
+   "sha256": "e2f5d0bdaed36f9ff85d8c12a200f2f92f8ef634c6b0f6e9c11fe0282f618332"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S80dnsmasq",
+   "mode": "100755",
+   "bytes": 88,
+   "git_blob_sha": "e028490355a4677accc2dc119db20443f4d21fa1",
+   "sha256": "ef5401eb74e38532a9dfb67767979dd0da956e9dc99d66bccbf1b83325456fb3"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/init.d/S90wifi",
+   "mode": "100755",
+   "bytes": 6664,
+   "git_blob_sha": "4270dc8a02e2d0cf4a6ea22ada41e9ff6612c37b",
+   "sha256": "eb1a6624c9f7d224b0deb1ac51df59795b86ae3c3b00f131a6387553ba53a19f"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/inittab",
+   "mode": "100644",
+   "bytes": 1302,
+   "git_blob_sha": "3e626e439e683d3a128bb860b03fb2459760fa1b",
+   "sha256": "688a5473e1f0e6f0bd5ca327800932071cae0ded20559f56ee7ce8816cd994d0"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/modprobe.d/optocam-trim.conf",
+   "mode": "100644",
+   "bytes": 130,
+   "git_blob_sha": "cb6f6c60346176f59ff9d4c83e589fef35addb4c",
+   "sha256": "ee06d203bb6ce6dee63f33cb2fbbbce045d2013f2e0313d48a44b6ed84374954"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/etc/optocam-version",
+   "mode": "100644",
+   "bytes": 6,
+   "git_blob_sha": "6085e946503a10fb4d58a5c7d9a6e572c21ddd2e",
+   "sha256": "6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/home/dkumkum/cmunvt.ttf",
+   "mode": "100644",
+   "bytes": 192988,
+   "git_blob_sha": "39bd61cceb5c061f29dfe4b00612653b42f38dbb",
+   "sha256": "9881d1e94e420084d735ca72a967285ee01f3dfddaf87db738858812975b1eec"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/home/dkumkum/optocamlogo.svg",
+   "mode": "100644",
+   "bytes": 5761,
+   "git_blob_sha": "b34189c399fed3352b91118ebcf248d5552f9a9d",
+   "sha256": "00cc10ed2d9d71d2ad7a9c086ebeff7c035b1fec7f2930fca51cb28ef9057f32"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/home/dkumkum/photos",
+   "mode": "120000",
+   "bytes": 12,
+   "git_blob_sha": "b105c624fb421020522a4f77979c3573fb9d122f",
+   "sha256": "8811cb1b7cd4b9a3a2dc1f854ccc4c46aaa81b525362cb9c65c9fb6925fbea68",
+   "symlink_target": "/data/photos"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/root/.ssh",
+   "mode": "120000",
+   "bytes": 9,
+   "git_blob_sha": "cdbffe14f8f89ef4f022c432f18bf188c95b4730",
+   "sha256": "b8514009de8fc7b080bb2eb215e336119fbf6d72b8b14d5e5e894db377148f5e",
+   "symlink_target": "/data/ssh"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/libcamera/ipa/rpi/vc4/imx708.json",
+   "mode": "100644",
+   "bytes": 63254,
+   "git_blob_sha": "e05458e43c7da1204ba2d089acd12685e555d34e",
+   "sha256": "9f8993750d20aa960e563dde342c4bfc0ecbcc6652a41cba315594c1a04bebd0"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_color.png",
+   "mode": "100644",
+   "bytes": 802,
+   "git_blob_sha": "bd25bce8342b712899c3e5c7942d253cacfc0fb2",
+   "sha256": "890bfff5e0af7c98cff99ffed3d14d12e18b5a05d4d6f8c3115e65492f3fccc9"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_color.rgb",
+   "mode": "100644",
+   "bytes": 172800,
+   "git_blob_sha": "a1238602f35f33e2c73816749875e3c6cf78950e",
+   "sha256": "05105f31a371eb0915309c6e89ce27c577c985d2002c2d3bf903f2e459566080"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_gray.png",
+   "mode": "100644",
+   "bytes": 718,
+   "git_blob_sha": "d96d8148ae161cbb759f078736369b529c428ffb",
+   "sha256": "8008dadf87e24da202eefc9d8afb4ee84cefc6c2ffa5bf7b54530901ec561c0c"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_gray.rgb",
+   "mode": "100644",
+   "bytes": 172800,
+   "git_blob_sha": "e65a6be09d7d46978ad3a8cca04aee27e6e85490",
+   "sha256": "c64b0fd83feb07c2a130126a45698817a1a135e72f052f0ecd32f75f95064b42"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_photo.jpg",
+   "mode": "100644",
+   "bytes": 580460,
+   "git_blob_sha": "110fc0adf57a3f3f39d6ebe84148b3bc7de6f18e",
+   "sha256": "ecaeca644a8829e3c7d44e6eba8d49ca9528deeb1c345a9428d4596bb0f197ce"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/calib_photo.rgb",
+   "mode": "100644",
+   "bytes": 172800,
+   "git_blob_sha": "db8cdac9676fe408fbbdb764b6442a9056dd46c3",
+   "sha256": "37f6b4117d585a38262057778a4e575ca97c6511266f191af318397e0bb7f8aa"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/cmunvt.ttf",
+   "mode": "100644",
+   "bytes": 193880,
+   "git_blob_sha": "57bcaf45fba263c170c8211e31b847e2d319cfe7",
+   "sha256": "caa448a4a946bcfbbdc081600eac698a3762bb44a46454fd1d2f4dce1d234d40"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/dispcal",
+   "mode": "100644",
+   "bytes": 15,
+   "git_blob_sha": "b22d98c37b52df986b8c8718e3e936a3e50e14dc",
+   "sha256": "32f97cc06448b4542fbf14fe5408bfecd5de8729d7111a58db73914f63ff986b"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/gallery_server.py",
+   "mode": "100644",
+   "bytes": 209071,
+   "git_blob_sha": "f721e1d72fee6a67e23796c6e71828e4f8483400",
+   "sha256": "816f42ff45d0766a7eebb7e7cc74210a164bcdf202269c411a59b58d8eb2c92b"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/hostapd.conf",
+   "mode": "100644",
+   "bytes": 150,
+   "git_blob_sha": "3982fa7f9071376afeb54c0366a5d71d2706fb4c",
+   "sha256": "679df030492294b0bc7a562fcd56c111fd4b8d53cf48f4ab3866b8d7d2d38034"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/splash.raw",
+   "mode": "100644",
+   "bytes": 115200,
+   "git_blob_sha": "89b3efd354add36ddec01c4652c3b356dc2f0a21",
+   "sha256": "9e7a9a38f30afa8e1d18d1af1498c679765c72e53f6da264feafb9e4d5f0ce3e"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/transfer-start.sh",
+   "mode": "100755",
+   "bytes": 1606,
+   "git_blob_sha": "0234b3f4f8db482e611926369d4802d1d1284478",
+   "sha256": "cc7088a3535ba324c856af5315d49bb8965c3d24b2f54e70dc390bc770e3f35d"
+  },
+  {
+   "path": "software/firmware-buildroot/overlay/usr/share/optocam/transfer-stop.sh",
+   "mode": "100755",
+   "bytes": 653,
+   "git_blob_sha": "a0660c18224741ce221e1354aa43cb67293bf08a",
+   "sha256": "9337b153a0aa09bd9657ecfd64295531821ce06dee719ef05c3dcbdc1265407d"
+  },
+  {
+   "path": "software/firmware-buildroot/package/libcamera/libcamera.hash",
+   "mode": "100644",
+   "bytes": 1109,
+   "git_blob_sha": "050297f3a7bc9f3f39067f2dad91c65c3a9015a0",
+   "sha256": "dd0c545b24ccf74d1fdc11783299c6fa2eaff00e9b16f399cda6926eaf572c8b"
+  },
+  {
+   "path": "software/firmware-buildroot/package/libcamera/libcamera.mk",
+   "mode": "100644",
+   "bytes": 4640,
+   "git_blob_sha": "518ef9fb34132d44c5424d564bcec727e331ef6b",
+   "sha256": "c22f5837b9f20839ce6392aa40361ab15c9772d23ce7957b71bb9a5101d09aa2"
+  },
+  {
+   "path": "software/firmware-buildroot/package/optocamzero/Config.in",
+   "mode": "100644",
+   "bytes": 756,
+   "git_blob_sha": "31361e7b7ccd0ed58b1d3f094308d2ca3536e3ee",
+   "sha256": "7e57a66f4a4834399816581b0300dabb2a5c17928b05b131723b7d808e8fe300"
+  },
+  {
+   "path": "software/firmware-buildroot/package/optocamzero/optocamzero.mk",
+   "mode": "100644",
+   "bytes": 897,
+   "git_blob_sha": "adf0b30a7bcd5bc7b854efc61d9e27daeca598bd",
+   "sha256": "84be30f1683c1c6f30feca0c12d78b29cad2203a7e9e9d1155f5b1174af2d12f"
+  },
+  {
+   "path": "software/firmware-buildroot/src/Makefile",
+   "mode": "100644",
+   "bytes": 1716,
+   "git_blob_sha": "e5979ec7d7352a1b06244b9e3ed81f0ebf8ad9ac",
+   "sha256": "77b32ac322999c43e74008d136bcf9be3470a361964e2a1cbe9fcc14bd8c62a8"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_app.cpp",
+   "mode": "100644",
+   "bytes": 128135,
+   "git_blob_sha": "971a2f3f4d47c02bb1c34d99c55b848a81827ccc",
+   "sha256": "76ff43826f042f4df6536132a158350a30ef13928252af425d0eab72cd8aef79"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_gif.h",
+   "mode": "100644",
+   "bytes": 11360,
+   "git_blob_sha": "1ff0ecb09ba079500f402b8c2c72b236e81dda07",
+   "sha256": "bf90e69f6cd55fff8cc929be6a8a80a08528a66e0d0abd25ac4b32af3bb6760e"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_hud.h",
+   "mode": "100644",
+   "bytes": 23435,
+   "git_blob_sha": "476769cdf90b9580241fc30875da8c82f122640b",
+   "sha256": "6070afe54f3859f252ed8bad97891891b80835bc9a98761554cec4aa1efb900c"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_preview.cpp",
+   "mode": "100644",
+   "bytes": 9085,
+   "git_blob_sha": "3520a7dac9c146e410c674ca92601564a3feef3c",
+   "sha256": "1c26d5aee7dcaa5662ea68dba052947a6bdfac69ba58dbf99713776d86699024"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_render.h",
+   "mode": "100644",
+   "bytes": 17059,
+   "git_blob_sha": "3ae3efc16c7ce2307045b89a71f2f6e94fbb9c49",
+   "sha256": "853d62ddc5bcdac802c18f4cd9f5059d7b5a895ff5f2dbd17fa63381a305eca4"
+  },
+  {
+   "path": "software/firmware-buildroot/src/optocam_splash.c",
+   "mode": "100644",
+   "bytes": 3996,
+   "git_blob_sha": "8f21728cc22c872834b858c0702e608c79119247",
+   "sha256": "1f6edeb1bed92ea06a123674d048c0a7874dd946d93b4bb2e74024cd0705aff1"
+  },
+  {
+   "path": "software/firmware-buildroot/src/st7789_test.c",
+   "mode": "100644",
+   "bytes": 4048,
+   "git_blob_sha": "8c22774bdd8bd30963edc33ab046edd3131c4036",
+   "sha256": "53a6fb553223658673e8c715d63b8ab6f5467783b0caa00514ec5b0acb40ddbf"
+  },
+  {
+   "path": "software/python-legacy/README.md",
+   "mode": "100644",
+   "bytes": 1821,
+   "git_blob_sha": "3757d13b63a711bf13ecca76a2fc359eac14655a",
+   "sha256": "dfebe791dc8aa2867e0eb28d46802a9f5bca7e191ed555bfa44f8492525c3b0c"
+  },
+  {
+   "path": "software/python-legacy/assets/cmunvt.ttf",
+   "mode": "100644",
+   "bytes": 193880,
+   "git_blob_sha": "57bcaf45fba263c170c8211e31b847e2d319cfe7",
+   "sha256": "caa448a4a946bcfbbdc081600eac698a3762bb44a46454fd1d2f4dce1d234d40"
+  },
+  {
+   "path": "software/python-legacy/assets/optocamlogo.svg",
+   "mode": "100644",
+   "bytes": 5761,
+   "git_blob_sha": "b34189c399fed3352b91118ebcf248d5552f9a9d",
+   "sha256": "00cc10ed2d9d71d2ad7a9c086ebeff7c035b1fec7f2930fca51cb28ef9057f32"
+  },
+  {
+   "path": "software/python-legacy/assets/splash.raw",
+   "mode": "100644",
+   "bytes": 115200,
+   "git_blob_sha": "0055158b91b48c13a6ce5cb855b7e401b0d50015",
+   "sha256": "4c28d85f3eae62ef15f2604bbd6042ea8af0f4f323c57029e0d3800cac8d8170"
+  },
+  {
+   "path": "software/python-legacy/install.sh",
+   "mode": "100644",
+   "bytes": 10355,
+   "git_blob_sha": "65b9a06d774d725b459ed49ac6aefbe37c10a262",
+   "sha256": "f4edaed6ba6c5b0af1d5256c6c58221f50f7fbcbcf3d7c66e58e4bc1df335ee6"
+  },
+  {
+   "path": "software/python-legacy/scripts/gallery_server.py",
+   "mode": "100644",
+   "bytes": 75472,
+   "git_blob_sha": "95469cb37193455ec79d443fd33c76d8e0479666",
+   "sha256": "e4de183c6093568e4ae60628f4cad60f2443b8d70f2262f447df27c1daa80c8b"
+  },
+  {
+   "path": "software/python-legacy/scripts/optocamzero.py",
+   "mode": "100644",
+   "bytes": 102366,
+   "git_blob_sha": "2fbbcdf13a8bc0ff4b617441936e3acdd7fd20d7",
+   "sha256": "28bd610d070f8f49b9e54bca751c002f1f866ae17ff998409348bd429ac70d74"
+  },
+  {
+   "path": "software/python-legacy/services/camera-auto.service",
+   "mode": "100644",
+   "bytes": 1347,
+   "git_blob_sha": "40a706a36ac1fd7faedb8567b907177f80c35972",
+   "sha256": "e81eaeb057bc489fe272aba0b031aa8efc3d746385cc1bf023a6aae8019c3a08"
+  },
+  {
+   "path": "software/python-legacy/services/dnsmasq-optocam.conf",
+   "mode": "100644",
+   "bytes": 85,
+   "git_blob_sha": "b449268b2a7bd630df6b73a9e3470af596f3cd9e",
+   "sha256": "cc314f9bbf562059e4b5c52cd352b84d0a3878c5d4adca524ee3c4037c040ee3"
+  },
+  {
+   "path": "software/python-legacy/services/hostapd.conf",
+   "mode": "100644",
+   "bytes": 201,
+   "git_blob_sha": "4c1f3f141ebe925b6bc13bbd1cc90b2fe2729df1",
+   "sha256": "4de7b3b2d5f42ee9ab8653db536e2658066338b3dc52839f4c76d62300e59125"
+  },
+  {
+   "path": "software/python-legacy/services/optocam-gallery.service",
+   "mode": "100644",
+   "bytes": 238,
+   "git_blob_sha": "a5ffc14c9234b97dd85362bcbdc60306485730df",
+   "sha256": "764f0d6bdc8ccff4a4ecd620c529b848344d205ce81569af6a4bcceb2af95701"
+  },
+  {
+   "path": "software/python-legacy/services/optocam-hotspot.service",
+   "mode": "100644",
+   "bytes": 1059,
+   "git_blob_sha": "0bf0d24ac932fc957032e3e4d1befaea91a0521f",
+   "sha256": "06808bd3bd9e75eb91032603525c5b653821e7a2816b59ac0ae08980cb81add0"
+  },
+  {
+   "path": "software/python-legacy/services/uap0.service",
+   "mode": "100644",
+   "bytes": 280,
+   "git_blob_sha": "04593169a99927ddc672133666be6a278a06b7f4",
+   "sha256": "698d098807623a76604ef78ec184f9b8453692852a3465c880d6fed1ba25573d"
+  }
+ ],
+ "excluded_from_mirror": []
+}
